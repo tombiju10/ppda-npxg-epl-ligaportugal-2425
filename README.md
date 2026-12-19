@@ -4,7 +4,7 @@
 Master's Thesis in Football Game Analysis — Universidade da Maia (UMAIA)  
 Supervised by Prof. Dr. Diogo Coutinho
 
-![PPDA vs npxG/90 across Premier League and Liga Portugal](images/research_graph.png)
+![PPDA vs npxG/90 across Premier League and Liga Portugal](images/Research_Graph.png)
 
 ## Overview
 This study compares pressing intensity (**PPDA**) and open-play chance creation (**npxG/90**) across **38 clubs and 686 matches** in the Premier League and Liga Portugal during the 2024/25 season. All statistical analyses were conducted in **Jamovi**.
