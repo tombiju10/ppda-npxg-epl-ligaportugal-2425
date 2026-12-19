@@ -36,10 +36,10 @@ This study compares pressing intensity (**PPDA**) and open-play chance creation 
 * Practical applications are analytical proposals, not match-tested interventions.
 
 ## Repository Contents
-* `images/research_graph.png` — Scatter plot visualization (PPDA vs. npxG/90)
-* `data/club_summary_2425.csv` — Aggregated 38-club summary dataset
-* `analysis/jamovi_results.pdf` — Exported Jamovi statistical outputs
-* `analysis/pressing_analysis.omv` — Jamovi project file *(if included)*
+* `images/Research_Graph.png` — Scatter plot visualization (PPDA vs. npxG/90)
+* `data/database.csv` — Aggregated 38-club summary dataset
+* `analysis/master database.pdf` — Exported Jamovi statistical outputs
+* `analysis/master database.omv` — Jamovi project file 
 
 ## Next Steps
 Expanding this framework to **player-level event data** with role-based comparisons to better isolate individual pressing ability from team tactical systems.
